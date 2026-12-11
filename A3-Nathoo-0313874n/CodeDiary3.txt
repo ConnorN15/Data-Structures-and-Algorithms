@@ -1,0 +1,12 @@
+Oct 6, 2026
+- Created SinglyLinkedList class
+- Implemented Node class
+- Added add, remove and traverse methods
+- Added extra add method for when index is not given
+- Added extra remove method for removing by value rather than index
+- Added SinglyLinkedList test cases for each method
+- Created DoublyLinkedCircularList class
+- Modified Node class to be used for DoublyLinked list
+- Added add, removeIndex, removeValue, and traverse methods by modifying singlylinked list method counterparts
+- Added testing for DoublyLinkedCircularList
+- Added functionality for traverse in doublyLinkedCircularList so it can move backwards

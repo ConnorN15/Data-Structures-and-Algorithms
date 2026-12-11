@@ -1,0 +1,25 @@
+Oct 26, 2026
+- Added Size, Depth, and insertValue methods, along with node class
+- started work on file input method to take input from file if user chooses
+- Added file input to main instead of having seperate method
+- Added code to manually add entries into an array
+Oct 28, 2026
+- Added BST class
+- Added error checking to user inputs to make sure nothing could be entered that would give an error
+- fixed issue with sentinel value (x) not registering because of it getting caught in the int error checking
+- beagn working on breadth first traversal
+- completed breadth first traversal, assignment did not specify doing it recursively so used a while loop
+- tested code
+- In no particular order:
+	- fixed issue with size returning wierd things, issue was missing brackets on size call
+	- fixed issue with main not being defined properly
+	- fixed issue with BSt class having no init
+	- fixed multiple issues with insertNode method
+	- fixed file input giving infinite loop is file name wasn't found
+- Started work on depth first traversal
+- Added nested helper function to depthTraversal to make work easier
+- completed work on depthTraverse
+- Tested depthTraverse
+- Tested code as a whole
+- Fixed infinite loop if invalid choice is chosen on the input method choice
+

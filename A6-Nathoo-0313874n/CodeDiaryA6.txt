@@ -1,0 +1,11 @@
+Nov 3, 2026
+- Added Read from file method
+- Added whitespace removal and punctuation removal to read from file method
+- Moved String cleaning to seperate method
+- Added constructor 
+- Moved String cleaning back to file reading method
+- Added code to add items to the hash table to the read from file method
+- Added lookup and print table methods
+- Added loadFactor method
+- Added code to main to test methods
+- Created dataset to use for testing

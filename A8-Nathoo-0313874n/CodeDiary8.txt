@@ -1,0 +1,9 @@
+Nov 25th, 2026
+- Implemented addVertex, addEdge, removeEdge, and removeVertex methods
+- Added indexOf method
+- Added Display
+- Tested code
+Nov 26th, 2026
+- Added DFS and BFS for adjacency list and matrix
+- Tested code
+- Added finalized test code that checks everything for submission

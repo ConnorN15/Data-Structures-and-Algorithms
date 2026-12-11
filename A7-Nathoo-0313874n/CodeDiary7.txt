@@ -1,0 +1,15 @@
+Nov 12th, 2026
+- Started work on QuickSort
+- Completed Quicksort
+- Started work on MergeSort
+- Completed MergeSort
+- Tested sorting
+- fixed minor issues
+Nov 13th, 2026
+- Started work on comparison method
+Nov 14th, 2026
+- Completed comparison method
+- Tested comparison method
+- Fixed issues
+- Tested again
+- Fixed more issues

@@ -1,0 +1,14 @@
+Oct 20, 2026
+- Started on java max heap implementation
+- fixed issue with method giving me and error for no error handling by adding try catch
+- Created method to print the heap
+- Created method to find the root of the heap
+- Started on method to remove the root of the heap
+- Created pushDown method and finished remove root method
+- Created bubbleUp method
+- Created methods to add to heap and to heapify an arraylist
+- Added code in main to test
+- Created method to read from file and add everything to 
+- Started on python min heap implementation
+- Added all methods from java max heap implementation, with different logic to make it a min heap and python terminology
+- Added the same testing code from max heap modified for phythbo
